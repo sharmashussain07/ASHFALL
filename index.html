@@ -1,0 +1,177 @@
+<!doctype html><meta charset="utf-8" /><link rel="icon" href="data:," /><title>Ashfall • Reign of Demons</title>
+<style>
+  body {
+    margin: 0;
+    background: black;
+    color: #ffe7b6;
+    font: 14px Georgia;
+    overflow: hidden;
+    user-select: none;
+  }
+  canvas {
+    display: block;
+  }
+  main {
+    position: absolute;
+    inset: 0;
+    box-shadow: inset 0 0 18vw #020112aa;
+    pointer-events: none;
+    text-align: center;
+    text-shadow: 0 2px 5px black;
+  }
+  header {
+    margin: 4vh auto;
+    width: 52%;
+    letter-spacing: 0.32em;
+    font-size: 13px;
+  }
+  section {
+    position: absolute;
+    bottom: 6%;
+    left: 5%;
+    width: 23%;
+    text-align: left;
+    letter-spacing: 0.25em;
+    font-size: 11px;
+  }
+  .bar {
+    margin: 9px 0;
+    background: #130f18;
+    border: 1px solid #bc915a;
+    box-shadow: 0 0 0 3px #100c14aa;
+    height: 8px;
+    position: relative;
+  }
+  .bar:before,
+  .bar:after {
+    content: "";
+    position: absolute;
+    background: #32202a;
+    border: 1px solid wheat;
+    width: 9px;
+    height: 9px;
+    transform: rotate(45deg);
+    top: -2px;
+    left: -5px;
+  }
+  .bar:after {
+    left: auto;
+    right: -5px;
+  }
+  i {
+    display: block;
+    height: 100%;
+    background: linear-gradient(#ff995a, #b72e19 45%, #751721);
+    transition: width 0.14s;
+  }
+  #life {
+    background: linear-gradient(#fff, #599cd3);
+  }
+  #energy {
+    background: #ebb965;
+    transition: none;
+  }
+  footer {
+    position: absolute;
+    bottom: 6%;
+    right: 4%;
+    font: 12px Arial;
+    letter-spacing: 1px;
+  }
+  b {
+    color: white;
+    margin-left: 16px;
+  }
+  article {
+    position: absolute;
+    bottom: 19%;
+    width: 100%;
+    letter-spacing: 0.23em;
+    font-size: 12px;
+  }
+  strong {
+    display: block;
+    font: 5vw Georgia;
+    letter-spacing: 0.18em;
+    margin-bottom: 16px;
+  }
+</style>
+<main>
+  <header>
+    <span id="boss-title">VORATH · THE CINDER KING</span>
+    <div class="bar"><i id="health"></i></div>
+  </header>
+  <section>
+    ◆ &nbsp; ASH KNIGHT
+    <div class="bar"><i id="life"></i></div>
+    <div class="bar" style="height: 3px; width: 75%"><i id="energy"></i></div>
+    <div class="bar" style="height: 3px; width: 65%"><i id="magic" style="background: linear-gradient(90deg, #52b7ff, #d48aff);"></i></div>
+  </section>
+  <footer id="tips">
+    WASD · Move　 J · Cut　 RMB · Heavy　 K · Leap　 Space · Roll　 E · Special　 Q · Ultimate　 F · Awaken　 Tab · Lock
+  </footer>
+  <article id="msg">✦　 CLICK TO ENGAGE　 ✦</article>
+  <div id="lock">◇</div>
+</main>
+<style>
+  header {
+    width: 46%;
+    font-size: 11px;
+  }
+  section {
+    width: 19%;
+    font-size: 9px;
+  }
+  .bar {
+    height: 5px;
+    background: #140d19;
+    border-color: #ad8043;
+  }
+  .bar:after,
+  .bar:before {
+    width: 7px;
+    height: 7px;
+  }
+  .bar span {
+    display: block;
+    position: absolute;
+    inset: 0;
+    background: #ffc776;
+    transition: width 0.6s 0.23s;
+  }
+  i {
+    position: relative;
+  }
+  #lock {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    opacity: 0.74;
+  }
+  article {
+    bottom: 12%;
+    text-shadow:
+      0 1px 3px black,
+      0 1px 8px black;
+  }
+  #tips {
+    font-size: 11px;
+  }
+</style>
+<script src="libraries/three.min.js"></script>
+<script src="src/environment/hdr.js"></script>
+<script src="src/environment/textures.js"></script>
+<script src="src/core/engine.js"></script>
+<script src="src/environment/world.js"></script>
+<script src="src/characters/models.js"></script>
+<script src="src/effects/effects.js"></script>
+<script src="src/characters/motion.js"></script>
+<script src="src/core/save.js"></script>
+<script src="src/progression/upgrades.js"></script>
+<script src="src/combat/weapons.js"></script>
+<script src="src/combat/abilities.js"></script>
+<script src="src/progression/levels.js"></script>
+<script src="src/combat/bossAI.js"></script>
+<script src="src/progression/progression.js"></script>
+<script src="src/ui/forge.js"></script>
+<script src="src/ui/menus.js"></script>
+<script src="src/core/game.js"></script>

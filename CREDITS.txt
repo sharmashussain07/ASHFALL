@@ -1,0 +1,35 @@
+ASHFALL: REIGN OF DEMONS — CREDITS & ATTRIBUTION
+===================================================
+
+GAME DEVELOPMENT
+----------------
+Developed by Sharmas Hussain
+GitHub: https://github.com/sharmashussain07
+Copyright (c) 2026 Sharmas Hussain
+
+Original game code, campaign progression, 10-level boss AI, sword evolution
+forge, character upgrades, procedural shaders, character/demon models, rig
+motion, terrain structures, game effects and synthesized sounds were authored
+for this Ashfall project (MIT License in LICENSE).
+
+THIRD-PARTY LIBRARIES
+---------------------
+Three.js r160 and its RGBELoader (from examples/jsm/loaders/RGBELoader.js,
+converted to use the local global THREE object in src/environment/hdr.js).
+Copyright (c) 2010-2023 three.js authors
+MIT License in libraries/THREE-LICENSE.txt
+https://github.com/mrdoob/three.js/tree/r160
+
+THIRD-PARTY ASSETS (CC0)
+------------------------
+Poly Haven CC0 assets, embedded in src/environment/textures.js:
+https://polyhaven.com/license
+- https://polyhaven.com/a/rock_ground_02
+- https://polyhaven.com/a/rock_face_03
+- https://polyhaven.com/a/metal_plate
+- https://polyhaven.com/a/kloppenheim_06_puresky
+
+The first three are 1K JPG sets including diffuse, OpenGL normals, packed AO/
+roughness/metal and displacement. The renderer uses the first three channels
+of map types as appropriate and creates terrain relief in geometry. The 1K HDR
+sky lights surfaces. The visible sky uses an independent procedural shader.
